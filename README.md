@@ -62,6 +62,10 @@ Defined reporting requirements based on stakeholder needs to monitor assessment 
 
 Designed the dashboard structure and layout in rough sketch to ensure clear information hierarchy and usability.
 
+<img width="2735" height="1823" alt="3" src="https://github.com/user-attachments/assets/51b129f1-b294-41ea-a27f-3707f65957da" />
+<img width="2735" height="1823" alt="4" src="https://github.com/user-attachments/assets/44b0003e-e85c-4cd9-9a30-a9749093af07" />
+
+
 **5. Data Modeling**
 
 Prepared and structured the dataset to support stage-based analysis, ensuring consistency across different process steps. The model enables efficient aggregation, filtering, and comparison of assessment progress across organizations, categories, and stages.
